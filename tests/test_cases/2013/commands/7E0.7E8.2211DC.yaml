@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     BEETLE_MAP_RAW: 456.01562
   response: 7E8056211DC16CD
+- expected_values:
+    BEETLE_MAP_RAW: 843.98438
+  response: 7E8056211DC2A33
